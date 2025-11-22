@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checklist actividades</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="main-container">
+      <h1>Checklist actividades</h1>
+
+      <div class="input-section">
+        <p>Nueva tarea</p>
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="input-actividad"
+            placeholder="Escribe una tarea..."
+          />
+          <button id="btn-agregar">Agregar</button>
+        </div>
+      </div>
+
+      <div class="content-area">
+        <div class="stats-panel">
+          <p>Total: <span id="total-tareas">0</span></p>
+          <p>Realizadas: <span id="total-realizadas">0</span></p>
+        </div>
+
+        <div class="list-panel">
+          <div class="list-header">
+            <span class="col-id">ID</span>
+            <span class="col-tarea">Tarea</span>
+            <span class="col-accion"></span>
+          </div>
+
+          <ul id="lista-actividades"></ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
